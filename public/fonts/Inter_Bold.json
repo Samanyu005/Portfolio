@@ -1,0 +1,12 @@
+{
+  "glyphs": {
+    " ": { "ha": 266, "x_min": 0, "x_max": 0, "o": "" },
+    "!": { "ha": 266, "x_min": 90, "x_max": 175, "o": "m175 651l-26 -456h-33l-26 456v162h85v-162zm-85 -555v-96h85v96h-85z" },
+    "\"": { "ha": 453, "x_min": 66, "x_max": 386, "o": "m66 622l-7 191h87l-8 -191h-72zm260 0l-8 191h88l-8 -191h-72z" }
+  },
+  "familyName": "Inter",
+  "resolution": 1000,
+  "boundingBox": { "yMin": -250, "yMax": 1000, "xMin": -100, "xMax": 1500 },
+  "underlineThickness": 50,
+  "underlinePosition": -100
+}
